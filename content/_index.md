@@ -46,7 +46,7 @@ Former members
 
 ## Publications
 
-  - *Morrissette, S.*, Muthukumarana, S., **Turgeon, M.**. "Clustering dissimilarities with the Dirichlet process". To appear in Data Science in Science.
+  - *Morrissette, S.*, Muthukumarana, S., **Turgeon, M.**. "Clustering dissimilarities with the Dirichlet process". Data Science in Science, 5: 2026. [doi:10.1080/26941899.2026.2750605](https://doi.org/10.1080/26941899.2026.2750605)
 
   - *Ba, I.*, **Turgeon, M.**, Veniamin, S., ..., Muthukumarana, S, McGregor, K. "A Bayesian factor analysis model for high-dimensional microbiome count data". AStA Adv Stat Anal 110: 2026. [doi:10.1007/s10182-026-00569-2](https://doi.org/10.1007/s10182-026-00569-2)
 
